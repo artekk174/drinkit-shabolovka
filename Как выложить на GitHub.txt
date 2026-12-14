@@ -1,0 +1,19 @@
+КАК ВЫЛОЖИТЬ САЙТ НА GITHUB PAGES (нужен компьютер, браузер)
+
+1. Распакуйте архив. Внутри папка drinkit-site: в ней index.html, drinkit-ozhidanie-zakazov.pdf, папка assets и файл .nojekyll.
+2. Зайдите на github.com в новый аккаунт. Справа вверху + , New repository.
+   Repository name: drinkit-shabolovka
+   Public (публичный). Нажмите Create repository.
+3. На странице репозитория нажмите "uploading an existing file" (или Add file, Upload files).
+4. Откройте папку drinkit-site и перетащите в окно браузера ВСЁ, что внутри неё: index.html, pdf-файл и папку assets
+   (саму папку drinkit-site перетаскивать не надо, иначе адрес сайта будет длиннее).
+   Файл .nojekyll можно не загружать, сайт работает и без него.
+5. Внизу нажмите Commit changes. Дождитесь, пока загрузится весь список файлов (около 20 файлов, всего 15 МБ).
+6. Settings, слева Pages. В блоке Build and deployment:
+   Source: Deploy from a branch, Branch: main, папка / (root). Нажмите Save.
+7. Через 1-2 минуты наверху страницы Pages появится адрес:
+   https://ВАШ-ЛОГИН.github.io/drinkit-shabolovka/
+   Откройте его, проверьте. Пришлите этот адрес в чат: я сделаю QR и вставлю в презентацию.
+
+Если видео не открывается сразу, подождите минуту: первые загрузки у GitHub Pages идут медленно.
+Сайт закрыт от поисковиков (noindex), но по ссылке и по QR открывается у всех.
